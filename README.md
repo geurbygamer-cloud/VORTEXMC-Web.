@@ -1,1 +1,1 @@
-# VORTEXMC-Web.
+VORTEXMC Hosting — web pública estática. Publicar index.html, style.css, app.js y assets/ en la raíz de GitHub Pages. Panel, pagos y servidores aún no conectados. Recursos gráficos de vh.zip: verifica licencia antes de publicar.
